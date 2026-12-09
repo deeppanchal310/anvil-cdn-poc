@@ -1,0 +1,25 @@
+
+{
+  "items": {
+    "999999999": [
+      {
+        "action": "update",
+        "changeType": "value",
+        "group": "Details",
+        "originalName": "Test Material",
+        "originalValue": "Steel",
+        "newName": "Test Material",
+        "newValue": "Stainless Steel"
+      },
+      {
+        "action": "add",
+        "changeType": "new",
+        "group": "Details",
+        "originalName": null,
+        "originalValue": null,
+        "newName": "Test Coating",
+        "newValue": "Zinc"
+      }
+    ]
+  }
+}
